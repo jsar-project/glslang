@@ -3532,65 +3532,6 @@ void TBuiltIns::initialize(int version, EProfile profile, const SpvVersion& spvV
             "u64vec3 subtractSaturate(u64vec3, u64vec3);"
             "u64vec4 subtractSaturate(u64vec4, u64vec4);"
 
-            "int average(int, int);"
-            "ivec2 average(ivec2, ivec2);"
-            "ivec3 average(ivec3, ivec3);"
-            "ivec4 average(ivec4, ivec4);"
-
-            "int16_t average(int16_t, int16_t);"
-            "i16vec2 average(i16vec2, i16vec2);"
-            "i16vec3 average(i16vec3, i16vec3);"
-            "i16vec4 average(i16vec4, i16vec4);"
-
-            "int64_t average(int64_t, int64_t);"
-            "i64vec2 average(i64vec2, i64vec2);"
-            "i64vec3 average(i64vec3, i64vec3);"
-            "i64vec4 average(i64vec4, i64vec4);"
-
-            "uint average(uint, uint);"
-            "uvec2 average(uvec2, uvec2);"
-            "uvec3 average(uvec3, uvec3);"
-            "uvec4 average(uvec4, uvec4);"
-
-            "uint16_t average(uint16_t, uint16_t);"
-            "u16vec2 average(u16vec2, u16vec2);"
-            "u16vec3 average(u16vec3, u16vec3);"
-            "u16vec4 average(u16vec4, u16vec4);"
-
-            "uint64_t average(uint64_t, uint64_t);"
-            "u64vec2 average(u64vec2, u64vec2);"
-            "u64vec3 average(u64vec3, u64vec3);"
-            "u64vec4 average(u64vec4, u64vec4);"
-
-            "int averageRounded(int, int);"
-            "ivec2 averageRounded(ivec2, ivec2);"
-            "ivec3 averageRounded(ivec3, ivec3);"
-            "ivec4 averageRounded(ivec4, ivec4);"
-
-            "int16_t averageRounded(int16_t, int16_t);"
-            "i16vec2 averageRounded(i16vec2, i16vec2);"
-            "i16vec3 averageRounded(i16vec3, i16vec3);"
-            "i16vec4 averageRounded(i16vec4, i16vec4);"
-
-            "int64_t averageRounded(int64_t, int64_t);"
-            "i64vec2 averageRounded(i64vec2, i64vec2);"
-            "i64vec3 averageRounded(i64vec3, i64vec3);"
-            "i64vec4 averageRounded(i64vec4, i64vec4);"
-
-            "uint averageRounded(uint, uint);"
-            "uvec2 averageRounded(uvec2, uvec2);"
-            "uvec3 averageRounded(uvec3, uvec3);"
-            "uvec4 averageRounded(uvec4, uvec4);"
-
-            "uint16_t averageRounded(uint16_t, uint16_t);"
-            "u16vec2 averageRounded(u16vec2, u16vec2);"
-            "u16vec3 averageRounded(u16vec3, u16vec3);"
-            "u16vec4 averageRounded(u16vec4, u16vec4);"
-
-            "uint64_t averageRounded(uint64_t, uint64_t);"
-            "u64vec2 averageRounded(u64vec2, u64vec2);"
-            "u64vec3 averageRounded(u64vec3, u64vec3);"
-            "u64vec4 averageRounded(u64vec4, u64vec4);"
 
             "int multiply32x16(int, int);"
             "ivec2 multiply32x16(ivec2, ivec2);"

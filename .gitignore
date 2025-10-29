@@ -25,3 +25,9 @@ tools/
 # Random OS stuff
 .DS_Store
 ._*
+
+# Build output folders
+out-android/
+out-darwin/
+install/
+install-android/
